@@ -1,0 +1,5 @@
+sentinel_*.json
+sentinel_report_*.md
+__pycache__/
+*.pyc
+.DS_Store

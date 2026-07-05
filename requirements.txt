@@ -1,0 +1,6 @@
+# SENTINEL-GRC no tiene dependencias de Python externas.
+# Solo Python 3.10+ estándar (json, dataclasses, argparse, datetime, pathlib).
+#
+# Opcional para convertir informes a PDF:
+# sudo apt install pandoc texlive-xetex
+# pandoc informe.md -o informe.pdf
